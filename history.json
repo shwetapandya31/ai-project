@@ -1,0 +1,79 @@
+[
+    {
+        "target_lang": "gu",
+        "original_text": "\u0924\u0941\u092e\u094d\u0939\u0940 \u0915\u0938\u0947 \u0906\u0939\u093e\u0924?",
+        "translated_text": "\u0aa4\u0aae\u0ac7 \u0a95\u0ac7\u0aae \u0a9b\u0acb?",
+        "audio_file": "audio22.mp3",
+        "timestamp": "2025-08-20 17:56:04"
+    },
+    {
+        "target_lang": "gu",
+        "original_text": "\u0915\u0948\u0938\u0947 \u0939\u094b?",
+        "translated_text": "\u0aa4\u0aae\u0ac7 \u0a95\u0ac7\u0aae \u0a9b\u0acb?",
+        "audio_file": "audio21.mp3",
+        "timestamp": "2025-08-20 17:55:39"
+    },
+    {
+        "target_lang": "gu",
+        "original_text": "\u0915\u0948\u0938\u0947 \u0939\u094b?",
+        "translated_text": "\u0aa4\u0aae\u0ac7 \u0a95\u0ac7\u0aae \u0a9b\u0acb?",
+        "audio_file": "audio20.mp3",
+        "timestamp": "2025-08-20 17:55:09"
+    },
+    {
+        "target_lang": "gu",
+        "original_text": "\u0906\u092a \u0915\u0948\u0938\u0947 \u0939\u0948\u0902",
+        "translated_text": "\u0aa4\u0aae\u0ac7 \u0a95\u0ac7\u0aae \u0a9b\u0acb",
+        "audio_file": "audio19.mp3",
+        "timestamp": "2025-08-20 17:53:51"
+    },
+    {
+        "target_lang": "gu",
+        "original_text": "kaise ho",
+        "translated_text": "\u0a95\u0ac8\u0ab8\u0ac7 \u0ab9\u0acb",
+        "audio_file": "audio18.mp3",
+        "timestamp": "2025-08-20 17:51:59"
+    },
+    {
+        "target_lang": "mr",
+        "original_text": "age",
+        "translated_text": "\u0935\u092f",
+        "audio_file": "audio17.mp3",
+        "timestamp": "2025-08-20 17:51:21"
+    },
+    {
+        "target_lang": "hi",
+        "original_text": "age",
+        "translated_text": "\u0906\u092f\u0941",
+        "audio_file": "audio16.mp3",
+        "timestamp": "2025-08-20 17:51:20"
+    },
+    {
+        "target_lang": "gu",
+        "original_text": "age",
+        "translated_text": "\u0ab5\u0aaf",
+        "audio_file": "audio15.mp3",
+        "timestamp": "2025-08-20 17:51:19"
+    },
+    {
+        "target_lang": "mr",
+        "original_text": "hello great",
+        "translated_text": "\u0939\u0945\u0932\u094b \u091b\u093e\u0928",
+        "audio_file": "audio3.mp3",
+        "timestamp": "2025-08-05 22:21:30"
+    },
+    {
+        "target_lang": "mr",
+        "original_text": "hello nice",
+        "translated_text": "\u0939\u0945\u0932\u094b \u091b\u093e\u0928",
+        "audio_file": "audio2.mp3",
+        "timestamp": "2025-08-05 22:21:20"
+    },
+    {
+        "target_lang": "mr",
+        "original_text": "hello",
+        "translated_text": "\u0939\u0945\u0932\u094b",
+        "audio_file": "audio1.mp3",
+        "timestamp": "2025-08-05 22:21:11"
+    }
+]
